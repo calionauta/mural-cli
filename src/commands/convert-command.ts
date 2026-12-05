@@ -42,6 +42,10 @@ export class ConvertCommand {
     }
 
     // Create mural
+    if (!workspaceId) {
+      throw new Error('Workspace ID is required');
+    }
+    
     const mural = await this.api.createMural({
       title: options.title,
       workspaceId,

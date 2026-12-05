@@ -36,6 +36,10 @@ export class MuralCommands {
     }
 
     // Create mural
+    if (!workspaceId) {
+      throw new Error('Workspace ID is required');
+    }
+    
     const mural = await this.api.createMural({
       title: options.title,
       workspaceId,
@@ -67,6 +71,10 @@ export class MuralCommands {
         throw new Error('No workspaces found.');
       }
       workspaceId = workspaces[0].id;
+    }
+
+    if (!workspaceId) {
+      throw new Error('Workspace ID is required');
     }
 
     // Get murals

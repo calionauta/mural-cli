@@ -1,0 +1,160 @@
+{
+  "murals": [
+    {
+      "title": "Ecoautoria - Jogo de Testemunho Narrativo",
+      "description": "Mural completo do jogo Ecoautoria v1.0 - Prática narrativa com testemunhas externas baseada na terapia narrativa de Michael White",
+      "widgets": [
+        {
+          "type": "title",
+          "text": "ECOAUTORIA",
+          "x": 600,
+          "y": 50,
+          "width": 200,
+          "height": 50,
+          "style": { "fontSize": 28, "fontWeight": "bold" }
+        },
+        {
+          "type": "text",
+          "text": "Máximo 1h30 de duração total",
+          "x": 550,
+          "y": 450,
+          "width": 300,
+          "height": 30,
+          "style": { "fontSize": 14, "color": "#666" }
+        },
+        {
+          "type": "area",
+          "text": "FASE 1: A História\n📖\nCarta Ação + Contexto + Percepção\n~25min\n\nO cliente conta sua história inicial",
+          "x": 100,
+          "y": 100,
+          "width": 250,
+          "height": 350,
+          "style": { "backgroundColor": "#4dabf7" }
+        },
+        {
+          "type": "area",
+          "text": "FASE 2: Testemunhas\n💫\nRefletindo com Selos\n35 cartas de selos\n~25min\n\nTestemunhas conversam entre si, cliente em posição de escuta",
+          "x": 400,
+          "y": 100,
+          "width": 250,
+          "height": 350,
+          "style": { "backgroundColor": "#ffd43b" }
+        },
+        {
+          "type": "area",
+          "text": "FASE 3: Reflexão\n🪞\nCliente Reflete\n~10min\n\n'Que tocou mais sobre o que você ouviu?'",
+          "x": 700,
+          "y": 100,
+          "width": 250,
+          "height": 350,
+          "style": { "backgroundColor": "#e0d4f7" }
+        },
+        {
+          "type": "area",
+          "text": "FASE 4: Todos Juntos\n🌿 (Opcional)\nTodos conversam livremente\n~15min\n\nPrincípios: des-centramento, democratização, transparência",
+          "x": 1000,
+          "y": 100,
+          "width": 250,
+          "height": 350,
+          "style": { "backgroundColor": "#d0f0c0" }
+        },
+        {
+          "type": "sticky_note",
+          "text": "⭐ OBJETO DO CLIENTE\n(mova entre as fases)",
+          "x": 600,
+          "y": 500,
+          "width": 150,
+          "height": 100,
+          "style": { "backgroundColor": "#fff9db" }
+        },
+        {
+          "type": "sticky_note",
+          "text": "🎬 10 Cartas de AÇÃO\nBaralho de início",
+          "x": 100,
+          "y": 520,
+          "width": 180,
+          "height": 80,
+          "style": { "backgroundColor": "#d0ebff" }
+        },
+        {
+          "type": "sticky_note",
+          "text": "🔍 10 Cartas de CONTEXTO\nEnriquecimento de fatos",
+          "x": 300,
+          "y": 520,
+          "width": 180,
+          "height": 80,
+          "style": { "backgroundColor": "#d0f0c0" }
+        },
+        {
+          "type": "sticky_note",
+          "text": "👁️ 10 Cartas de PERCEPÇÃO\nEnriquecimento de significados",
+          "x": 500,
+          "y": 520,
+          "width": 180,
+          "height": 80,
+          "style": { "backgroundColor": "#e0d4f7" }
+        },
+        {
+          "type": "sticky_note",
+          "text": "💡 20 Metáforas\n🧠 5 Ressonância\n📚 5 Aprendi\n❤️ 5 Tocado\nTotal: 35 selos",
+          "x": 720,
+          "y": 520,
+          "width": 200,
+          "height": 120,
+          "style": { "backgroundColor": "#fff3bf" }
+        },
+        {
+          "type": "text",
+          "text": "📋 REGRAS DO JOGO:\n• Sem aplausos/elogios genéricos (\"você foi muito bem\")\n• Sem dar conselhos (\"eu faria x\")\n• Sem interpretação teórica ou julgamento\n• Tom subjuntivo: \"talvez\", \"possivelmente\", \"eu me pergunto se\"\n• Cliente é autor privilegiado de sua história",
+          "x": 950,
+          "y": 520,
+          "width": 300,
+          "height": 150,
+          "style": { "fontSize": 12 }
+        },
+        {
+          "type": "arrow",
+          "startX": 350,
+          "startY": 250,
+          "endX": 400,
+          "endY": 250,
+          "text": "→"
+        },
+        {
+          "type": "arrow",
+          "startX": 650,
+          "startY": 250,
+          "endX": 700,
+          "endY": 250,
+          "text": "→"
+        },
+        {
+          "type": "arrow",
+          "startX": 950,
+          "startY": 250,
+          "endX": 1000,
+          "endY": 250,
+          "text": "→"
+        },
+        {
+          "type": "text",
+          "text": "Composição: Facilitador + Cliente + Testemunhas externas (mínimo 2)",
+          "x": 100,
+          "y": 680,
+          "width": 400,
+          "height": 30,
+          "style": { "fontSize": 12, "fontStyle": "italic" }
+        },
+        {
+          "type": "text",
+          "text": "Baseado na prática de Testemunhas Externas de Michael White (Dulwich Centre) e inspirado no Narratopia de Cynthia Kurtz",
+          "x": 100,
+          "y": 720,
+          "width": 600,
+          "height": 40,
+          "style": { "fontSize": 11, "color": "#666" }
+        }
+      ]
+    }
+  ]
+}
