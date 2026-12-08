@@ -38,3 +38,6 @@ coverage/
 tmp/
 temp/
 *.tmp
+!.engram/
+.engram/*
+!.engram/config.json
